@@ -27,9 +27,9 @@ The structure of the folder originally is as follows:
     Integration_Site_Verification/
     ├── feature_datasets/
     │   ├── fragilesites.tsv
-    │   ├── oncogenes.tsv
+    │   └── oncogenes.tsv
     ├── raw_data/
-    │   ├── SRR3104451_hg19.txt
+    │   └── SRR3104451_hg19.txt
     ├── 1_integration_site_verification.py
     ├── environment.yml
     ├── pipeline.pkl
@@ -66,7 +66,7 @@ The structure should look like this:
     │   ├── microsat.txt
     │   ├── oncogenes.tsv
     │   ├── polyDb.txt
-    │   ├── rnaCluster.txt
+    │   └── rnaCluster.txt
     ├── figures/
     │   ├── 1_predicted_true_sites.csv
     │   ├── 2_model_prediction_countplot.png
@@ -75,11 +75,11 @@ The structure should look like this:
     │   ├── 5_heatmap.png
     │   ├── 6_distribution_of_QC_Metrics.png
     │   ├── 7_site_count_per_chromosome.png
-    │   ├── 8_window_count.png
+    │   └── 8_window_count.png
     ├── logs/
-    │   ├── 1_integration_site_verification_log.log
+    │   └── 1_integration_site_verification_log.log
     ├── raw_data/
-    │   ├── SRR3104451_hg19.txt
+    │   └── SRR3104451_hg19.txt
     ├── annotated_integration_data_predictions.csv
     ├── annotated_integration_data.csv
     ├── environment.yml
